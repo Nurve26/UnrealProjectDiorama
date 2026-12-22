@@ -1,0 +1,30 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/SaveGame/BP_SaveGame.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_6C55D65A_Box_6C55D65A/GC_Box.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/ND/DYECK2CQIIK0K7P1S9Q4QV.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/KS/S6FN5763AW81OOQCVNK7CZ.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_6C55D65A.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_6C55D65A_Box_6C55D65A/BP_Test.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/3E/1X1LEOKPLYK72EI0O377MV.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_B9EF13F9.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Cylinder_415A171F.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Cylinder_B717C7BC.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_B9EF13F9_Box_B9EF13F9/GC_Box.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/F5/ZP72SB18Z8M44GFWC77OKW.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_6C55D65A_Box_6C55D65A/BP_Test2.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_B9EF13F9_Box_B9EF13F9/BP_WallCrossing.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_64BBCE8B.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/ThirdPerson/_GENERATED/tarde/Box_64BBCE8B_Box_64BBCE8B/GC_Box.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/KR/7HYOI7HYC1KV5Q7420A487.uasset",
+				"C:/Users/tarde.DESKTOP-DNTOBIH/UnrealProjectDiorama/MyProject2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/AJ/WM0Z00B39PT2TXRX74D8S2.uasset"
+			]
+		}
+	]
+}
